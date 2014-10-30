@@ -23,7 +23,7 @@ PhenoMiner is based on text/data-mining technology - natural language processing
 
 A release of the PhenoMiner database has been made to the Zenodo repository. This currently contains all phenotypes found using the ABNORMAL semantic grouping and filtered for associations with human heritable diseases in the Online Mendelian Inheritance of Man (OMIM) database. 
 
-** Please see: ** 
+**Please see:** 
 
 https://zenodo.org/record/12493 and cite DOI: 10.5281/zenodo.12493 (publication pending)
 
