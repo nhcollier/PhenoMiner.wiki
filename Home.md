@@ -49,12 +49,12 @@ Collier, N., Kafkas, S., Kim, J.H. and McEntyre, J. (2015), "OMIM concept annota
 
 ## Collaborators
 
-    Dietrich Rebholz-Schuhmann (University of Zurich)
+    Dietrich Rebholz-Schuhmann (University of Zurich and EMBL-EBI)
     Damian Smedley (Wellcome Trust Sanger Institute)
     Anika Oellrich (WellcomeTrust Sanger Institute)
     Tudor Groza (University of Queensland)
     Peter Robinson (Charite Universitatsmedizin Berlin)
-    Vu Tran Mai (University of Vietnam)
+    Vu Tran Mai (Vietnam National University)
     Jo McEntyre (EMBL-EBI)
 
 ## Funding
