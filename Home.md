@@ -43,6 +43,10 @@ Collier, N., Paster, F. and Tran, M. V (2014), "The impact of near domain transf
 
 EuropePMC external links to OMIM inferred from PhenoMiner data <http://europepmc.org/search?query=%28LABS_PUBS:%221485%22%29> (select an article and then select the External Links tab). 
 
+**Please cite:**
+Collier, N., Kafkas, S., Kim, J.H. and McEntyre, J. (2015), "OMIM concept annotation: Steps towards automated tagging the disease iterature using PhenoMiner phenotypes", Force 2015 Research Communications and e-Scholarship Conference, Oxford, 12-13 January. 
+
+
 ## Collaborators
 
     Dietrich Rebholz-Schuhmann (University of Zurich)
